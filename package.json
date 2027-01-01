@@ -11,6 +11,6 @@
     "ws": "^8.23.4"
   },
   "devDependencies": {
-    "ccusage": "20.1.4"
+    "ccusage": "20.1.7"
   }
 }
